@@ -1,4 +1,4 @@
-![OG Image](https://repo-og-generator.vercel.app/arcade?description=A%20suite%20of%20interactive%2C%20browser-based%20games%20configured%20with%20SvelteKit%20and%20optimized%20for%20Cloudflare%20Workers.&scale=2)
+# ![arcade](https://studio.amansanoj.com/amansanoj/arcade?format=banner)
 
 ## Index
 - [Features](#features)
